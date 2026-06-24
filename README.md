@@ -359,6 +359,7 @@ No circular imports. `constants.py` is the only shared leaf.
 
 ## References
 
-1. A. Edraki, W.-Y. Chan, J. Jensen, & D. Fogerty, "Speech Intelligibility Prediction Using Spectro-Temporal Modulation Analysis," IEEE/ACM TASLP 29, 210–225 (2021).
-2. C. H. Taal et al., "A Short-Time Objective Intelligibility Measure for Time-Frequency Weighted Noisy Speech," ICASSP 2010.
-3. J. Jensen and C. H. Taal, "An Algorithm for Predicting the Intelligibility of Speech Masked by Modulated Noise Maskers," IEEE TASLP 2016.
+1. Bashir, A., Wang, H., Edraki, A., Chan, W.-Y., Jensen, J. Intelligibility Prediction for Time-Modified Speech Signals Using Spectro-Temporal Modulation Features. Interspeech 2025.
+2. A. Edraki, W.-Y. Chan, J. Jensen, & D. Fogerty, "Speech Intelligibility Prediction Using Spectro-Temporal Modulation Analysis," IEEE/ACM TASLP 29, 210–225 (2021).
+3. C. H. Taal et al., "A Short-Time Objective Intelligibility Measure for Time-Frequency Weighted Noisy Speech," ICASSP 2010.
+4. J. Jensen and C. H. Taal, "An Algorithm for Predicting the Intelligibility of Speech Masked by Modulated Noise Maskers," IEEE TASLP 2016.
