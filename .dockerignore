@@ -1,0 +1,20 @@
+# Exclude output data and large audio files from the build context
+/data
+/output
+*.wav
+*.mat
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter notebooks and scratch files
+*.ipynb
+.ipynb_checkpoints/
+
+# Git
+.git/
+.gitignore

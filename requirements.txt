@@ -1,0 +1,35 @@
+# -----------------------------------------------------------------------
+# HurryII SIP — Python dependencies
+# -----------------------------------------------------------------------
+# Install order matters for linmdtw:
+#   1. pip install Cython<3 setuptools wheel numpy
+#   2. pip install --no-build-isolation -r requirements.txt
+#
+# Or just run:  docker build .
+# -----------------------------------------------------------------------
+
+# Build-time requirement for linmdtw.
+# Must be Cython <3 — linmdtw 0.1.7 uses old numpy typed memoryview syntax
+# that broke in Cython 3.x.
+Cython<3
+
+# Core numerics
+numpy>=1.24
+scipy>=1.10
+
+# Audio I/O and processing
+librosa>=0.10
+soundfile>=0.12
+
+# DTW alignment (requires Cython at build time — see note above)
+# numba is a transitive dependency of linmdtw
+numba>=0.57
+linmdtw>=0.1.7
+
+# Plotting (used in exploratory cells; not required for pipeline)
+matplotlib>=3.7
+
+# -----------------------------------------------------------------------
+# Project-local modules (NOT on PyPI — must be on PYTHONPATH):
+#   si_utils  — log_mel_spectrogram, sgbfb, remove_silent_frames helpers
+#   utils     — thirdoct, stft, resample_o
